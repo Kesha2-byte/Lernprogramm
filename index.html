@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Webbasiertes Lernprogramm als Progressive Web App">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <title>Lernprogramm PWA</title>
+</head>
+<body>
+  <div class="frame">
+    <header class="top-ribbon">
+      <section class="ribbon-cell">
+        <span class="micro-label">Lernprogramm</span>
+        <p class="ribbon-copy">PWA Quiz mit lokalen Aufgaben, REST und Highscore.</p>
+      </section>
+
+      <section class="ribbon-cell category-strip">
+        <span class="micro-label">Kategorien</span>
+        <p class="ribbon-copy">Modus wählen</p>
+        <div class="category-flyout">
+          <div id="categoryList" class="category-list" aria-label="Aufgabenkategorien"></div>
+        </div>
+      </section>
+
+      <section class="ribbon-cell session-cell">
+        <span class="micro-label">Session</span>
+        <div class="session-meta">
+          <h2 id="statusLine">Kategorie wählen</h2>
+          <div class="session-badge">
+            <span id="progressText">0 / 0</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="ribbon-cell">
+        <span class="micro-label">Quelle</span>
+        <p id="sourceInfo" class="ribbon-copy">Noch keine aktive Quelle.</p>
+      </section>
+    </header>
+
+    <section class="hero-band">
+      <div class="hero-copy-block">
+        <span class="micro-label">Study Flow</span>
+        <h1>Study Flow</h1>
+        <p>
+          Webtechnologien, Mathematik, Noten und REST-Aufgaben in einer installierbaren Lern-App.
+        </p>
+      </div>
+
+      <div class="hero-actions">
+        <div class="hero-mini">
+          <span class="micro-label">Status</span>
+          <div class="hero-tags">
+            <span id="categoryBadge" class="category-badge">Bereit</span>
+            <span id="questionType" class="question-type">Standard</span>
+          </div>
+        </div>
+        <button id="installButton" class="ghost-button" hidden>App installieren</button>
+      </div>
+    </section>
+
+    <main class="content-grid">
+      <section class="question-stage">
+        <div class="progress-shell">
+          <progress id="progressBar" value="0" max="100">0%</progress>
+        </div>
+
+        <div id="questionContent" class="question-content">
+          <p>Aufgabe</p>
+        </div>
+
+        <div id="noteStaff" class="note-staff" hidden></div>
+
+        <div id="feedbackBox" class="feedback" aria-live="polite"></div>
+
+        <div class="answer-zone-head">
+          <span class="micro-label">Antworten</span>
+          <p>Eine Option wählen.</p>
+        </div>
+
+        <div id="answersList" class="answers-stack" role="list"></div>
+
+        <div class="action-bar">
+          <button id="nextButton" class="primary-button" disabled>Weiter</button>
+          <button id="restartButton" class="ghost-button" disabled>Neu starten</button>
+        </div>
+      </section>
+
+      <aside class="right-panel">
+        <section class="info-card">
+          <span class="micro-label">Spieler</span>
+          <label class="player-label" for="playerNameInput">Name vor dem Start eingeben</label>
+          <input id="playerNameInput" class="player-input" type="text" maxlength="40" placeholder="Zum Beispiel Alex">
+        </section>
+
+        <section class="info-card stats-card">
+          <span class="micro-label">Live</span>
+          <dl class="stats-list">
+            <div>
+              <dt>Richtig</dt>
+              <dd id="correctCount">0</dd>
+            </div>
+            <div>
+              <dt>Falsch</dt>
+              <dd id="wrongCount">0</dd>
+            </div>
+            <div>
+              <dt>Quote</dt>
+              <dd id="accuracyCount">0%</dd>
+            </div>
+            <div>
+              <dt>Kategorie</dt>
+              <dd id="activeCategoryName">-</dd>
+            </div>
+          </dl>
+        </section>
+
+      <section class="info-card">
+        <span id="highscoreLabel" class="micro-label">Highscore</span>
+        <div id="highscoreList" class="highscore-list">
+          <p class="placeholder-text">Noch keine Ergebnisse gespeichert.</p>
+        </div>
+      </section>
+
+        <section id="summaryBox" class="info-card accent-card">
+          <span class="micro-label">Ergebnis</span>
+          <p>Zusammenfassung erscheint hier.</p>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script defer src="./assets/vendor/katex/katex.min.js"></script>
+  <script type="module" src="./assets/js/main.js"></script>
+</body>
+</html>

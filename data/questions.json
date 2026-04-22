@@ -1,0 +1,87 @@
+{
+  "web": [
+    {
+      "a": "Welche Authentifizierung ist direkt als HTTP-Mechanismus bekannt?",
+      "l": ["Digest Access Authentication", "OAuth 2.0", "One-Time Password", "WebAuthn"],
+      "explanation": "Digest Access Authentication gehort zu den klassischen HTTP-Authentifizierungsverfahren."
+    },
+    {
+      "a": "Welches Transportprotokoll eignet sich besonders fur zeitkritische Datenubertragung?",
+      "l": ["UDP", "TCP", "HTTP", "TLS"],
+      "explanation": "UDP verzichtet auf Verbindungsaufbau und erneute Zustellung, wodurch es schneller reagieren kann."
+    },
+    {
+      "a": "Welche Aussage beschreibt den Zweck von CSS am besten?",
+      "l": ["CSS steuert Darstellung und Layout von HTML-Inhalten.", "CSS speichert Datenbankeintrage.", "CSS ersetzt JavaScript fur Logik.", "CSS ist ein HTTP-Header."],
+      "explanation": "CSS ist fur Gestaltung, Layout, Farben, Abstande und responsive Darstellung zustandig."
+    },
+    {
+      "a": "Wofur steht die Abkurzung PWA?",
+      "l": ["Progressive Web App", "Portable Web Access", "Private Web API", "Programmable Web Adapter"],
+      "explanation": "PWA steht fur Progressive Web App."
+    },
+    {
+      "a": "Welche Browser-Technik ermoglicht Nachladen von Daten ohne komplettes Reload?",
+      "l": ["Ajax", "SVG", "DNS", "SMTP"],
+      "explanation": "Ajax bezeichnet asynchrone Requests, meist via Fetch oder XMLHttpRequest."
+    },
+    {
+      "a": "Was liefert eine REST-API in diesem Projekt typischerweise zuruck?",
+      "l": ["JSON-Daten", "Nur Bitmap-Grafiken", "PDF-Dateien", "Ausschliesslich XML-Dateien"],
+      "explanation": "Die Aufgaben werden im JSON-Format ubertragen."
+    }
+  ],
+  "mathe": [
+    {
+      "a": "x^2 + x^2",
+      "l": ["2x^2", "x^4", "x^8", "2x^4"],
+      "explanation": "Gleiche Terme werden addiert: x^2 + x^2 = 2x^2."
+    },
+    {
+      "a": "\\frac{1}{2} + \\frac{1}{4}",
+      "l": ["\\frac{3}{4}", "\\frac{2}{6}", "\\frac{1}{8}", "1"],
+      "explanation": "Auf gemeinsamen Nenner bringen: 1/2 = 2/4, also 2/4 + 1/4 = 3/4."
+    },
+    {
+      "a": "x^2 \\cdot x^3",
+      "l": ["x^5", "x^6", "2x^5", "x"],
+      "explanation": "Bei gleicher Basis werden die Exponenten addiert."
+    },
+    {
+      "a": "\\sqrt{49}",
+      "l": ["7", "14", "6", "49"],
+      "explanation": "Die Quadratwurzel aus 49 ist 7."
+    },
+    {
+      "a": "\\int_0^1 x\\,dx",
+      "l": ["\\frac{1}{2}", "1", "2", "\\frac{1}{3}"],
+      "explanation": "Das Integral von x ist x^2/2, eingesetzt von 0 bis 1 ergibt 1/2."
+    }
+  ],
+  "noten": [
+    {
+      "a": "Welche Note ist auf dem Notensystem zu sehen?",
+      "notes": ["c/4"],
+      "l": ["C", "D", "E", "H"],
+      "explanation": "Die gezeigte Note entspricht dem Ton C."
+    },
+    {
+      "a": "Welcher Akkord ist auf dem Notensystem zu sehen?",
+      "notes": ["c/4", "e/4", "g/4"],
+      "l": ["C-Dur", "H-Dur", "F-Dur", "D-Moll"],
+      "explanation": "Die Tonstruktur C, E, G bildet einen C-Dur-Dreiklang."
+    },
+    {
+      "a": "Welche Note ist auf dem Notensystem zu sehen?",
+      "notes": ["a/4"],
+      "l": ["A", "G", "C", "F"],
+      "explanation": "Die gezeigte Note entspricht dem Ton A."
+    },
+    {
+      "a": "Welcher Akkord ist auf dem Notensystem zu sehen?",
+      "notes": ["d/4", "f/4", "a/4"],
+      "l": ["D-Moll", "D-Dur", "G-Dur", "A-Moll"],
+      "explanation": "D, F, A bildet einen D-Moll-Dreiklang."
+    }
+  ]
+}
